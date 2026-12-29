@@ -1,6 +1,6 @@
 # Package
 
-version = "1.2.0"
+version = "1.4.0"
 author = "User"
 description = "A full-featured job scheduler in Nim"
 license = "MIT"
